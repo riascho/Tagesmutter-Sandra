@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tagesmutter Sandra | Anmeldung</title>
+    <meta
+      name="description"
+      content="Anmeldung für einen Betreuungsplatz bei Tagesmutter Sandra."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Tagesmutter Sandra</a>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="index.html">Über mich</a></li>
+            <li><a href="einrichtung.html">Einrichtung</a></li>
+            <li><a href="verpflegung.html">Verpflegung</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a class="active" href="anmeldung.html">Anmeldung</a></li>
+            <li><a href="impressum.html">Impressum</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero small-hero">
+        <div class="container">
+          <p class="kicker">Anmeldung</p>
+          <h1>Unverbindliche Betreuungsanfrage</h1>
+          <p>
+            Füllen Sie das Formular aus, ich melde mich zeitnah bei Ihnen
+            zurück.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <form class="form-card" action="#" method="post">
+            <label for="name">Name der Eltern</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="child-name">Name des Kindes</label>
+            <input id="child-name" name="child_name" type="text" required />
+
+            <label for="child-age">Alter des Kindes</label>
+            <input
+              id="child-age"
+              name="child_age"
+              type="text"
+              placeholder="z. B. 18 Monate"
+              required
+            />
+
+            <label for="start-date">Gewünschter Betreuungsbeginn</label>
+            <input id="start-date" name="start_date" type="date" required />
+
+            <label for="email">E-Mail</label>
+            <input id="email" name="email" type="email" required />
+
+            <label for="message">Kurze Nachricht</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Was ist Ihnen in der Betreuung wichtig?"
+            ></textarea>
+
+            <button class="btn" type="submit">Anfrage senden</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Tagesmutter Sandra | <a href="impressum.html">Impressum</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
